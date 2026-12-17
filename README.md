@@ -1,4 +1,6 @@
-## Hey guys I'm Sean O, or Bertha dungfield. Based on ssundees crazy craft big bertha weapon. Anyways...
+##Hey guys
+
+I'm Sean O, or Bertha dungfield. Based on ssundees crazy craft big bertha weapon. Anyways...
 
 I'm currently a student at Cal Poly SLO, I'm trying my best to learn more about AI and python over this winter break, and this was recommended to me as a good first step.
 
